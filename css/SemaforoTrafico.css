@@ -1,0 +1,50 @@
+body {
+    text-align: center;
+    font-family: Arial;
+    background-color: white;
+}
+.titulo{
+     border: 1px outset black;
+}
+.semaforo {
+    background-color: black;
+    width: 100px;
+    padding: 15px;
+    margin: 30px auto;
+    border-radius: 20px;
+}
+
+.luz {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin: 10px auto;
+    background-color: gray;
+}
+
+.rojo.activa {
+    background-color: red;
+}
+
+.amarillo.activa {
+    background-color: yellow;
+}
+
+.verde.activa {
+    background-color: green;
+}
+
+input {
+    padding: 10px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px;
+    cursor: pointer;
+}
+
+p {
+    font-size: 20px;
+    font-weight: bold;
+}

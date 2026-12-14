@@ -1,0 +1,81 @@
+body{
+
+
+    background-color: rgb(217, 169, 169);
+   
+
+}
+
+h1{
+    color:darkblue;
+    text-align: center;
+    border: 20px dotted yellow;
+    background-color: rgba(255, 255, 255, 0.647);
+    
+    box-shadow: -10px -5px 50px rgba(255, 255, 0, 0.757);
+}
+
+
+.butcherman-regular {
+  font-family: "Butcherman", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.celestina{
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: gray;
+}
+
+#temerario{
+
+    color: green;
+}
+
+
+
+a{
+    border: 1px outset black;
+
+    background-color: aliceblue;
+}
+
+a:hover{
+    border: 1px outset black;
+    background-color: red;
+}
+
+a:active{
+    border: 1px outset black;
+    background-color: green;
+    color: white;
+}
+
+
+
+
+.div-celestina{
+
+    border: 20px solid rgb(67, 38, 2);
+
+    background-color: white;
+    padding: 150px;
+    margin-left: 300px;
+
+}
+
+.div-temerario{
+
+    border: 2px solid rgb(67, 38, 2);
+    background-color: white;
+    padding-right: 500px;
+
+}
+
+img{
+
+    width: 500px;
+    height: 200px;
+}

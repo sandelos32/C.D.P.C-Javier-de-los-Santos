@@ -1,0 +1,64 @@
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #f4f5f7;
+}
+
+.like-card {
+  background: #ffffff;
+  padding: 24px 32px;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.like-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.like-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 50%;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.like-btn:hover {
+  background-color: #ffeef2;
+  transform: scale(1.1);
+}
+
+.heart-icon {
+  font-size: 2rem;
+  color: #555555;
+  line-height: 1;
+  transition: color 0.15s ease;
+}
+
+.like-btn.liked .heart-icon {
+  color: #e11d48;
+}
+
+.like-count {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.like-status {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #4b5563;
+  min-height: 1.2em;
+}
